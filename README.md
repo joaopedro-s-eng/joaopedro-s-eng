@@ -6,7 +6,7 @@
 
 # Sobre mim
 
-Olá! Meu nome é **João Pedro**. Fiz o ensino médio integrado ao curso **Técnico em Informática** na **EEEP Aderson Borges de Carvalho**. Lá, estudei informática básica, redes de computadores, desenvolvimento de sistemas, programação orientada a objetos (POO) e bancos de dados.
+Olá! Sou o **João Pedro**. No curso **Técnico em Informática** da **EEEP Aderson Borges de Carvalho**, conheci a área de desenvolvimento de sistemas e pude me aprofundar em programação, como sempre quis.
 
 Durante meu estágio de **quatro meses** como técnico em informática na **Universidade Federal do Cariri (UFCA)**, participei da **adaptação e homologação de um novo sistema**. Configurei e testei o login institucional, ajustei as permissões dos usuários e preparei um roteiro de testes para a equipe validar as alterações antes da implantação.
 
