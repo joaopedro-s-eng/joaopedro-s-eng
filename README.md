@@ -6,15 +6,23 @@
 
 # Sobre mim
 
-Olá! Sou o **João Pedro**. No curso **Técnico em Informática** da **EEEP Aderson Borges de Carvalho**, conheci a área de desenvolvimento de sistemas e pude me aprofundar em programação, como sempre quis.
+Olá! Sou o **João Pedro**, tenho **17 anos** e sou de **Juazeiro do Norte, Ceará**. Sou técnico em Informática pela EEEP Aderson Borges de Carvalho e minha especialidade é o **desenvolvimento de sistemas**, com foco em **back-end**.
 
-Durante meu estágio de **quatro meses** como técnico em informática na **Universidade Federal do Cariri (UFCA)**, participei da **adaptação e homologação de um novo sistema**. Configurei e testei o login institucional, ajustei as permissões dos usuários e preparei um roteiro de testes para a equipe validar as alterações antes da implantação.
+Gosto de escrever código e de entender o que acontece entre um clique na tela e a resposta do servidor. Ao analisar esse fluxo, procuro descobrir quais regras o sistema precisa respeitar e o que pode dar errado quando várias pessoas o usam ao mesmo tempo.
 
-Hoje, meu foco é o **desenvolvimento back-end**. No [EducaNet](https://github.com/joaopedro-s-eng/EducaNetn), **desenvolvi sozinho toda a API REST** da plataforma de cursos com **Java e Spring Boot**. Modelei o banco de dados no **PostgreSQL** e implementei a autenticação, o gerenciamento de usuários e o acompanhamento do progresso de cada aluno.
+Levo a sério o que me comprometo a entregar. Faço questão de testar o que desenvolvo, revisar o código com a equipe e documentar as decisões para quem for dar continuidade ao trabalho.
 
----
+## 💼 Experiência
 
-### 🤖 Linguagens e tecnologias
+### Universidade Federal do Cariri (UFCA) · Estágio em Informática
+
+Durante **quatro meses**, participei da adaptação e homologação de um novo sistema da universidade. Configurei e testei o login institucional, ajustei as permissões dos usuários e preparei um roteiro de testes para a equipe validar as alterações antes da implantação.
+
+### [EducaNet](https://github.com/joaopedro-s-eng/EducaNetn) · Projeto acadêmico
+
+**Desenvolvi sozinho toda a API REST** da plataforma de cursos com **Java e Spring Boot**. Modelei o banco de dados no **PostgreSQL** e implementei a autenticação, o gerenciamento de usuários e o acompanhamento do progresso de cada aluno.
+
+## 🤖 Linguagens e tecnologias
 
 ### 🎨 Front-end
 
@@ -53,5 +61,7 @@ Hoje, meu foco é o **desenvolvimento back-end**. No [EducaNet](https://github.c
 ---
 
 ### 🤝 Vamos conversar?
+
+Gosto de trocar ideias sobre desenvolvimento back-end e estou aberto a colaborar em novos projetos.
 
 <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-s-811535291/"><img src="./assets/linkedin.png" alt="LinkedIn" width="100" height="29" /></a>
