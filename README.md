@@ -6,11 +6,17 @@
 
 # Sobre mim
 
-Olá! Sou o **João Pedro**, tenho **17 anos** e sou de **Juazeiro do Norte, Ceará**. Sou técnico em Informática pela EEEP Aderson Borges de Carvalho e minha especialidade é o **desenvolvimento de sistemas**, com foco em **back-end**.
+Olá! Sou o **João Pedro**, desenvolvedor **back-end** de **Juazeiro do Norte, Ceará**. Tenho **17 anos** e sou apaixonado por construir sistemas.
 
-Gosto de escrever código e de entender o que acontece entre um clique na tela e a resposta do servidor. Ao analisar esse fluxo, procuro descobrir quais regras o sistema precisa respeitar e o que pode dar errado quando várias pessoas o usam ao mesmo tempo.
+Foi no curso **Técnico em Informática** da **EEEP Aderson Borges de Carvalho** que pude me aprofundar em programação, como sempre quis. Descobri que gosto tanto de escrever código quanto de entender o caminho que uma informação percorre dentro de uma aplicação.
 
-Levo a sério o que me comprometo a entregar. Faço questão de testar o que desenvolvo, revisar o código com a equipe e documentar as decisões para quem for dar continuidade ao trabalho.
+Hoje, desenvolvo **APIs REST** com **Java e Spring Boot**, modelo dados no **PostgreSQL** e uso **Docker** para preparar meus ambientes de desenvolvimento. Também trabalho com **Python** e **TypeScript**.
+
+*E se duas pessoas tentarem atualizar o mesmo registro ao mesmo tempo?* Essa pergunta surgiu no meu estágio e mudou a forma como analiso os fluxos de uma aplicação. Desafios assim me motivam a estudar arquitetura de software e a criar sistemas mais confiáveis.
+
+Levo a sério o que me comprometo a entregar. Gosto de testar minhas ideias, revisar código em equipe e aprender com quem enxerga uma solução diferente da minha.
+
+⚡ **Vamos trocar ideias e construir algo juntos?**
 
 ## 💼 Experiência
 
@@ -60,8 +66,6 @@ Durante **quatro meses**, participei da adaptação e homologação de um novo s
 
 ---
 
-### 🤝 Vamos conversar?
-
-Gosto de trocar ideias sobre desenvolvimento back-end e estou aberto a colaborar em novos projetos.
+### 🤝 Contato
 
 <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-s-811535291/"><img src="./assets/linkedin.png" alt="LinkedIn" width="100" height="29" /></a>
