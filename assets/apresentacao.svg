@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="42" viewBox="0 0 420 42" role="img" aria-label="João Pedro • Java, Spring Boot, Python, TypeScript, APIs REST e SQL">
+<title>João Pedro • Desenvolvimento back-end</title>
+<style>
+.line { fill: #188536; }
+@media (prefers-color-scheme: dark) { .line { fill: #48c944; } }
+.reveal { transform-origin: 0 0; }
+.blink { animation: blink .85s steps(1,end) infinite; }
+@keyframes blink { 50% { opacity:0 } }
+@keyframes type { 0%,100%{transform:scaleX(0)} 28%,84%{transform:scaleX(1)} }
+
+ .l0 { animation: row0 16s steps(1,end) infinite; }
+ @keyframes row0 { 0%{visibility:hidden} 0%{visibility:visible} 25%{visibility:hidden} }
+ .l0 .reveal { animation: type 4s steps(18,end) infinite; }
+ .l0 .cursor { animation: move0 4s steps(18,end) infinite; }
+ @keyframes move0 { 0%,100%{transform:translateX(0px)} 28%,84%{transform:translateX(270px)} }
+ .l1 { animation: row1 16s steps(1,end) infinite; }
+ @keyframes row1 { 0%{visibility:hidden} 25%{visibility:visible} 50%{visibility:hidden} }
+ .l1 .reveal { animation: type 4s steps(10,end) infinite; }
+ .l1 .cursor { animation: move1 4s steps(10,end) infinite; }
+ @keyframes move1 { 0%,100%{transform:translateX(0px)} 28%,84%{transform:translateX(150px)} }
+ .l2 { animation: row2 16s steps(1,end) infinite; }
+ @keyframes row2 { 0%{visibility:hidden} 50%{visibility:visible} 75%{visibility:hidden} }
+ .l2 .reveal { animation: type 4s steps(19,end) infinite; }
+ .l2 .cursor { animation: move2 4s steps(19,end) infinite; }
+ @keyframes move2 { 0%,100%{transform:translateX(0px)} 28%,84%{transform:translateX(285px)} }
+ .l3 { animation: row3 16s steps(1,end) infinite; }
+ @keyframes row3 { 0%{visibility:hidden} 75%{visibility:visible} 100%{visibility:hidden} }
+ .l3 .reveal { animation: type 4s steps(15,end) infinite; }
+ .l3 .cursor { animation: move3 4s steps(15,end) infinite; }
+ @keyframes move3 { 0%,100%{transform:translateX(0px)} 28%,84%{transform:translateX(225px)} }
+.line, .line .cursor, .line .reveal { animation-delay:-1.5s !important; }
+@media (prefers-reduced-motion: reduce) {
+ .line, .line .reveal, .line .cursor, .blink { animation:none !important }
+ .cursor { display:none }
+}
+</style>
+<g class="line l0" visibility="visible" transform="translate(75,0)">
+ <clipPath id="c0"><rect class="reveal" width="271" height="42"/></clipPath>
+ <text y="29" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" textLength="270" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Java | Spring Boot</text>
+ <g class="cursor"><path class="blink" d="M2 6h2v28H2z"/></g></g>
+<g class="line l1" visibility="hidden" transform="translate(135,0)">
+ <clipPath id="c1"><rect class="reveal" width="151" height="42"/></clipPath>
+ <text y="29" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" textLength="150" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">João Pedro</text>
+ <g class="cursor"><path class="blink" d="M2 6h2v28H2z"/></g></g>
+<g class="line l2" visibility="hidden" transform="translate(67.5,0)">
+ <clipPath id="c2"><rect class="reveal" width="286" height="42"/></clipPath>
+ <text y="29" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" textLength="285" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Python | TypeScript</text>
+ <g class="cursor"><path class="blink" d="M2 6h2v28H2z"/></g></g>
+<g class="line l3" visibility="hidden" transform="translate(97.5,0)">
+ <clipPath id="c3"><rect class="reveal" width="226" height="42"/></clipPath>
+ <text y="29" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" textLength="225" lengthAdjust="spacingAndGlyphs" clip-path="url(#c3)">APIs REST | SQL</text>
+ <g class="cursor"><path class="blink" d="M2 6h2v28H2z"/></g></g>
+</svg>
