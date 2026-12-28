@@ -10,7 +10,7 @@ Olá! Meu nome é **João Pedro**. Fiz o ensino médio integrado ao curso **Téc
 
 Durante meu estágio de **quatro meses** como técnico em informática na **Universidade Federal do Cariri (UFCA)**, participei da **adaptação e homologação de um novo sistema**. Configurei e testei o login institucional, ajustei as permissões dos usuários e preparei um roteiro de testes para a equipe validar as alterações antes da implantação.
 
-Hoje, meu foco é o **desenvolvimento back-end** com **Java e Spring Boot**. Gosto de transformar regras de negócio em APIs REST e de modelar os dados que elas usam. No [EducaNet](https://github.com/joaopedro-s-eng/EducaNetn), por exemplo, implementei o acompanhamento do progresso dos alunos para que cada um pudesse retomar o curso de onde parou.
+Hoje, meu foco é o **desenvolvimento back-end**. No [EducaNet](https://github.com/joaopedro-s-eng/EducaNetn), **desenvolvi sozinho toda a API REST** da plataforma de cursos com **Java e Spring Boot**. Modelei o banco de dados no **PostgreSQL** e implementei a autenticação, o gerenciamento de usuários e o acompanhamento do progresso de cada aluno.
 
 ---
 
