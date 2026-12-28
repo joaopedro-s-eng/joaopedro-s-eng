@@ -18,7 +18,7 @@ Em **quatro meses de estágio** na UFCA, participei da adaptação e da homologa
 
 ### [EducaNet](https://github.com/joaopedro-s-eng/EducaNetn) · Plataforma de cursos
 
-Fui o **único desenvolvedor da API REST do EducaNet**. Usei Java e Spring Boot para implementar a autenticação, a gestão de usuários e o acompanhamento do progresso dos alunos. Também modelei o banco de dados em PostgreSQL.
+Participei do desenvolvimento do EducaNet, com foco na **API REST** da plataforma. Usei Java e Spring Boot para implementar a autenticação, o gerenciamento de usuários e o acompanhamento do progresso dos alunos. Também modelei o banco de dados em PostgreSQL.
 
 ## Tecnologias
 
