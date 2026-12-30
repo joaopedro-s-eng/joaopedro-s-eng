@@ -2,11 +2,11 @@
   <title>João Pedro · Desenvolvedor back-end</title>
   <style>
     .name {fill:#142a45}
-    .line {fill:#0963b1}
+    .line {fill:#1a7f37}
     .divider {stroke:#c5d6e6}
     @media (prefers-color-scheme:dark) {
       .name {fill:#f0f6ff}
-      .line {fill:#72caff}
+      .line {fill:#56d364}
       .divider {stroke:#374a60}
     }
     .blink {animation: blink .95s steps(1,end) infinite}
