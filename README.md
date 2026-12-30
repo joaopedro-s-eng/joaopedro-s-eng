@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/apresentacao.svg" alt="João Pedro · Desenvolvedor back-end" width="526" />
+  <img src="./assets/cabecalho.svg" alt="João Pedro · Desenvolvedor back-end" width="504" />
 </p>
 
 ## Sobre mim
